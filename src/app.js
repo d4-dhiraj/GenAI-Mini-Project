@@ -4,7 +4,7 @@ const app = express();
 app.use(express.json());
 
 // require all the routes here
-const approuter = require("./routes/auth.route");
+const authRouter = require("./routes/auth.route");
 
 
 //using all the routes here
