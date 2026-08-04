@@ -1,58 +1,188 @@
-const { GoogleGenAI } = require("@google/genai");
-const {z} = require("zod")
-const {zodToJsonSchema} = require("zod-to-json-schema")
+const { z } = require("zod");
+const { zodToJsonSchema } = require("zod-to-json-schema");
 
+// 1. Zod Schema
+const interviewReportSchema = z.object({
+  matchScore: z
+    .number()
+    .min(0)
+    .max(100)
+    .describe("The match score between 0 and 100."),
 
-const ai = new GoogleGenAI({
-  apiKey: process.env.GOOGLE_GENAI_API_KEY,
+  technicalQuestions: z
+    .array(
+      z.object({
+        question: z.string(),
+        intension: z.string(),
+        answer: z.string(),
+      })
+    )
+    .min(5),
+
+  behavioralQuestions: z
+    .array(
+      z.object({
+        question: z.string(),
+        intension: z.string(),
+        answer: z.string(),
+      })
+    )
+    .min(5),
+
+  skillGaps: z.array(
+    z.object({
+      skill: z.string(),
+      severity: z.enum(["low", "medium", "high"]),
+    })
+  ),
+
+  preparationPlan: z
+    .array(
+      z.object({
+        day: z.number(),
+        focus: z.string(),
+        tasks: z.array(z.string()),
+      })
+    )
+    .min(5),
 });
 
+async function generateInterviewReport({ resume, selfDescription, jobDescription }) {
+  const apiKey = process.env.GROQ_API_KEY || process.env.GROK_API_KEY;
 
-const interviewReportSchema = z.object({ 
-  matchScore: z.number().min(0).max(100).describe("The match score(0 to 100) between the candidate's profile and the job describe, indicating how well the candidate fits the role."),
+  if (!apiKey) {
+    throw new Error("GROQ_API_KEY is missing from environment variables.");
+  }
 
-  technicalQuestions: z.array(z.object({
-    question: z.string().describe("The technical question can be  asked in the interview"),
-    intension: z.string().describe("The intention of the interviewer behind asking the question"),
-    answer: z.string().describe("How to answer the question in a good way, what points to cover, what approach to take, what mistakes to avoid etc."),
-  })).describe("Technical questions are asked to assess the candidate's technical knowledge, problem-solving skills, and ability to apply their knowledge in practical scenarios."),
+  // Exact JSON Template example for model to mimic
+  const jsonExampleTemplate = {
+    matchScore: 85,
+    technicalQuestions: [
+      {
+        question: "Sample technical question?",
+        intension: "Interviewer intention here...",
+        answer: "Detailed answer approach here..."
+      },
+      {
+        question: "Sample technical question 2?",
+        intension: "Interviewer intention here...",
+        answer: "Detailed answer approach here..."
+      },
+      {
+        question: "Sample technical question 3?",
+        intension: "Interviewer intention here...",
+        answer: "Detailed answer approach here..."
+      },
+      {
+        question: "Sample technical question 4?",
+        intension: "Interviewer intention here...",
+        answer: "Detailed answer approach here..."
+      },
+      {
+        question: "Sample technical question 5?",
+        intension: "Interviewer intention here...",
+        answer: "Detailed answer approach here..."
+      }
+    ],
+    behavioralQuestions: [
+      {
+        question: "Sample behavioral question?",
+        intension: "Interviewer intention here...",
+        answer: "Detailed STAR method answer..."
+      },
+      {
+        question: "Sample behavioral question 2?",
+        intension: "Interviewer intention here...",
+        answer: "Detailed STAR method answer..."
+      },
+      {
+        question: "Sample behavioral question 3?",
+        intension: "Interviewer intention here...",
+        answer: "Detailed STAR method answer..."
+      },
+      {
+        question: "Sample behavioral question 4?",
+        intension: "Interviewer intention here...",
+        answer: "Detailed STAR method answer..."
+      },
+      {
+        question: "Sample behavioral question 5?",
+        intension: "Interviewer intention here...",
+        answer: "Detailed STAR method answer..."
+      }
+    ],
+    skillGaps: [
+      { skill: "Docker", severity: "high" }
+    ],
+    preparationPlan: [
+      { day: 1, focus: "Topic name", tasks: ["Task 1", "Task 2"] },
+      { day: 2, focus: "Topic name", tasks: ["Task 1", "Task 2"] },
+      { day: 3, focus: "Topic name", tasks: ["Task 1", "Task 2"] },
+      { day: 4, focus: "Topic name", tasks: ["Task 1", "Task 2"] },
+      { day: 5, focus: "Topic name", tasks: ["Task 1", "Task 2"] },
+      { day: 6, focus: "Topic name", tasks: ["Task 1", "Task 2"] },
+      { day: 7, focus: "Topic name", tasks: ["Task 1", "Task 2"] }
+    ]
+  };
 
-  behavioralQuestions: z.array(z.object({
-    question: z.string().describe("The behavioral question can be asked in the interview"),
-    intension: z.string().describe("The intention of the interviewer behind asking the question"),
-    answer: z.string().describe("How to answer the question in a good way, what points to cover, what approach to take, what mistakes to avoid etc."),
-  })).describe("Behavioral questions are asked to understand the candidate's personality, work ethic, and how they handle various situations."),
+  const systemMessage = `You are an AI that outputs STRICT RAW JSON matching an exact structure.
 
-  skillGaps: z.array(z.object({
-    skill: z.string().describe("The skill that the candidate is lacking or needs improvement in"),
-    severity: z.enum(["low", "medium", "high"]).describe("The severity of the skill gap, indicating how critical it is for the candidate to improve in that area"),
-  })).describe("list of skill gaps that the candidate has, along with their severity, to help the candidate understand areas for improvement and focus on enhancing their skills."),
+CRITICAL RULES:
+1. "technicalQuestions" MUST be an array of EXACTLY 5 OBJECTS, each containing "question", "intension", and "answer". DO NOT send strings!
+2. "behavioralQuestions" MUST be an array of EXACTLY 5 OBJECTS, each containing "question", "intension", and "answer".
+3. "preparationPlan" MUST be an ARRAY of OBJECTS spanning 5 to 7 days, NOT an object.
+4. "severity" in skillGaps MUST strictly be "low", "medium", or "high".
 
-  preparationPlan: z.array(z.object({
-    day: z.number().describe("The day number in the preparation plan"),
-    focus: z.string().describe("The main focus or topic to be covered on that day"),
-    tasks: z.array(z.string()).describe("A list of tasks or activities to be completed on that day to prepare for the interview"),
-  })).describe("A structured preparation plan that outlines the daily focus and tasks to help the candidate effectively prepare for the interview, ensuring they cover all necessary topics and skills."),
-})
+EXPECTED EXACT OUTPUT STRUCTURE EXAMPLE:
+${JSON.stringify(jsonExampleTemplate, null, 2)}
 
+Return valid raw JSON only. Do not wrap in Markdown blocks.`;
 
-async function generateInterviewReport({resume, selfDescription, jobDescription}) {
+  const userPrompt = `Candidate Details:
+- Resume: ${resume}
+- Self Description: ${selfDescription}
+- Job Description: ${jobDescription}`;
 
-  const prompt = `Generate an interview report based on the following information:
-                  Resume: ${resume}
-                  Self Description: ${selfDescription}
-                  Job Description: ${jobDescription}`
+  const response = await fetch("https://api.groq.com/openai/v1/chat/completions", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+      Authorization: `Bearer ${apiKey}`,
+    },
+    body: JSON.stringify({
+      model: process.env.GROQ_MODEL || "llama-3.3-70b-versatile",
+      messages: [
+        { role: "system", content: systemMessage },
+        { role: "user", content: userPrompt },
+      ],
+      response_format: { type: "json_object" },
+      temperature: 0.1,
+      max_tokens: 4500,
+    }),
+  });
 
-  const response = await ai.models.generateContent({
-    model: "gemini-1.5-flash-8b",
-    contents: prompt,
-    config:{
-      responseMimeType: "application/json",
-      responseJsonSchema: zodToJsonSchema(interviewReportSchema)
-    }
-  })
+  const responseData = await response.json();
 
-  console.log(JSON.parse(response.text))
+  if (!response.ok) {
+    throw new Error(responseData?.error?.message || "Groq API request failed.");
+  }
+
+  let content = responseData?.choices?.[0]?.message?.content;
+
+  if (!content) {
+    throw new Error("No response content received from Groq API.");
+  }
+
+  content = content
+    .replace(/^```json\s*/i, "")
+    .replace(/^```\s*/i, "")
+    .replace(/```$/i, "")
+    .trim();
+
+  const report = JSON.parse(content);
+
+  // Validate with Zod
+  return interviewReportSchema.parse(report);
 }
 
 module.exports = generateInterviewReport;
