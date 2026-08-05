@@ -184,5 +184,4 @@ Return valid raw JSON only. Do not wrap in Markdown blocks.`;
   // Validate with Zod
   return interviewReportSchema.parse(report);
 }
-
 module.exports = generateInterviewReport;
