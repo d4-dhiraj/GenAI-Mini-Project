@@ -1,11 +1,18 @@
+<<<<<<< HEAD
 @use "./style/button.scss";
 
 * {
+=======
+@use "./styles/button.scss";
+
+*{
+>>>>>>> genai/main
     margin: 0%;
     padding: 0%;
     box-sizing: border-box;
 }
 
+<<<<<<< HEAD
 html,
 body,
 #root {
@@ -17,4 +24,15 @@ body,
 
 .highlight{
     color: #d20d3b;
+=======
+html,body,#root{
+    width:100%;
+    color: whitesmoke;
+    background-color: rgb(38, 38, 38);
+}
+
+
+.highlight{
+    color:rgb(222, 14, 14);
+>>>>>>> genai/main
 }
