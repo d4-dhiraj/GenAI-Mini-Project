@@ -1,0 +1,1203 @@
+resume_id,skill
+101,Go
+101,REST APIs
+101,.NET Core
+101,Redis
+101,Time Management
+101,Agile Methodologies
+102,Meta Ads
+102,SEM
+102,CRM
+102,Content Marketing
+102,Agile Methodologies
+103,Sass
+103,HTML5
+103,Next.js
+103,CSS3
+103,Vue.js
+103,Vite
+103,GraphQL
+103,Time Management
+103,GitHub
+104,Python
+104,Jira
+104,Playwright
+104,JUnit
+104,Selenium
+104,API Testing
+104,Cross-functional Collaboration
+104,Agile Methodologies
+105,Wireshark
+105,Incident Response
+105,IAM
+105,Vulnerability Management
+105,Linux
+105,Splunk
+105,Penetration Testing
+105,Meta Ads
+105,Email Campaigns
+105,Team Leadership
+106,Grafana
+106,Bash
+106,GitHub Actions
+106,Ansible
+106,Agile Methodologies
+107,NLP
+107,LLMs
+107,Data Analysis
+107,Statistics
+107,Time Management
+107,Communication
+108,Stakeholder Management
+108,SQL
+108,Product Analytics
+108,A/B Testing
+108,Jira
+108,Agile
+108,Communication
+108,Git
+109,Webpack
+109,Redux
+109,Tailwind CSS
+109,HTML5
+109,Next.js
+109,Vue.js
+109,Bootstrap
+109,HubSpot
+109,Email Campaigns
+109,Time Management
+109,Git
+110,AWS Redshift
+110,Data Warehousing
+110,BigQuery
+110,Snowflake
+110,Problem Solving
+110,Critical Thinking
+111,Manual Testing
+111,Python
+111,Jira
+111,Postman
+111,Team Leadership
+112,Jira
+112,Selenium
+112,Cypress
+112,Manual Testing
+112,JUnit
+112,Team Leadership
+113,NLP
+113,OpenCV
+113,Statistics
+113,TensorFlow
+113,NumPy
+113,Python
+113,Sass
+113,GraphQL
+113,Problem Solving
+113,Team Leadership
+114,Adobe XD
+114,Design Systems
+114,Wireframing
+114,HTML/CSS
+114,User Research
+114,Interaction Design
+114,Critical Thinking
+114,Problem Solving
+115,Product Strategy
+115,Agile
+115,A/B Testing
+115,PRD Writing
+115,SQL
+115,Scrum
+115,Roadmapping
+115,Git
+116,Product Analytics
+116,Roadmapping
+116,Agile
+116,SQL
+116,Jira
+116,User Stories
+116,Problem Solving
+117,Meta Ads
+117,Copywriting
+117,Email Campaigns
+117,Google Ads
+117,CRM
+117,Social Media Marketing
+117,SEO
+117,Git
+117,Team Leadership
+118,Accounting
+118,P&L Analysis
+118,Financial Modeling
+118,SAP
+118,Agile Methodologies
+119,Playwright
+119,Manual Testing
+119,Test Automation
+119,Java
+119,Problem Solving
+120,Tableau
+120,Budgeting
+120,P&L Analysis
+120,Accounting
+120,Excel (VBA)
+120,Power BI
+120,SQL
+120,Cross-functional Collaboration
+121,CI/CD
+121,Ansible
+121,Kubernetes
+121,Jenkins
+121,Linux
+121,Azure
+121,Bash
+121,User Journeys
+121,GitHub
+121,Team Leadership
+122,NLP
+122,TensorFlow
+122,SQL
+122,Machine Learning
+122,NumPy
+122,Python
+122,OpenCV
+122,MongoDB
+122,GitHub
+123,Meta Ads
+123,Content Marketing
+123,CRM
+123,Google Analytics
+123,SEO
+123,GitHub
+123,Critical Thinking
+124,Grafana
+124,Azure
+124,Kubernetes
+124,Prometheus
+124,Docker
+124,Linux
+124,Vue.js
+124,GraphQL
+124,Communication
+125,Swift
+125,Android SDK
+125,Flutter
+125,Firebase
+125,SQL
+125,Team Leadership
+126,Sass
+126,Redux
+126,GraphQL
+126,HTML5
+126,Agile Methodologies
+126,Git
+127,Firewalls
+127,Vulnerability Management
+127,Incident Response
+127,Wireshark
+127,Python
+127,Critical Thinking
+127,Communication
+128,Swift
+128,Flutter
+128,iOS Development
+128,Firebase
+128,Jetpack Compose
+128,Mobile UI
+128,Kotlin
+128,Postman
+128,TestNG
+128,Time Management
+129,Kotlin
+129,Firebase
+129,SwiftUI
+129,Jetpack Compose
+129,React
+129,Communication
+129,Git
+130,Incident Response
+130,Ethical Hacking
+130,Linux
+130,SIEM
+130,Firewalls
+130,Python
+130,Problem Solving
+131,CI/CD
+131,Azure
+131,Kubernetes
+131,Terraform
+131,AWS
+131,Bash
+131,GCP
+131,Critical Thinking
+131,Communication
+132,Kotlin
+132,Jetpack Compose
+132,Swift
+132,Flutter
+132,Accounting
+132,P&L Analysis
+132,Git
+132,Time Management
+133,Financial Modeling
+133,Power BI
+133,P&L Analysis
+133,SQL
+133,Budgeting
+133,Forecasting
+133,Corporate Finance
+133,Time Management
+134,dbt
+134,Scala
+134,AWS Redshift
+134,Databricks
+134,BigQuery
+134,Communication
+134,Team Leadership
+135,Ansible
+135,AWS
+135,Jenkins
+135,Linux
+135,GitHub Actions
+135,Problem Solving
+136,FastAPI
+136,MongoDB
+136,REST APIs
+136,Express.js
+136,Node.js
+136,C#
+136,PRD Writing
+136,Git
+136,Critical Thinking
+137,IAM
+137,Wireshark
+137,Linux
+137,Penetration Testing
+137,Incident Response
+137,Time Management
+137,Communication
+138,Apache Spark
+138,Snowflake
+138,Data Warehousing
+138,BigQuery
+138,Databricks
+138,Google Analytics
+138,Social Media Marketing
+138,Git
+139,Copywriting
+139,HubSpot
+139,Google Analytics
+139,SEO
+139,SEM
+139,Meta Ads
+139,Content Marketing
+139,Problem Solving
+140,Vite
+140,HTML5
+140,TypeScript
+140,Bootstrap
+140,Team Leadership
+140,Problem Solving
+141,SEM
+141,Copywriting
+141,Email Campaigns
+141,CRM
+141,Social Media Marketing
+141,Critical Thinking
+142,dbt
+142,AWS Redshift
+142,Data Warehousing
+142,Python
+142,Cross-functional Collaboration
+143,Excel (VBA)
+143,Variance Analysis
+143,Accounting
+143,SAP
+143,Tableau
+143,SQL
+143,Problem Solving
+144,iOS Development
+144,CoreData
+144,Android SDK
+144,Mobile UI
+144,SwiftUI
+144,Jetpack Compose
+144,Team Leadership
+144,Cross-functional Collaboration
+145,React Native
+145,Kotlin
+145,CoreData
+145,Firebase
+145,Mobile UI
+145,Jetpack Compose
+145,iOS Development
+145,Cross-functional Collaboration
+146,Snowflake
+146,Apache Spark
+146,BigQuery
+146,Scala
+146,Airflow
+146,dbt
+146,Python
+146,Communication
+147,Kafka
+147,SQL
+147,BigQuery
+147,dbt
+147,Scala
+147,ETL
+147,Data Warehousing
+147,Time Management
+147,Team Leadership
+148,Network Security
+148,Incident Response
+148,Penetration Testing
+148,Ethical Hacking
+148,Splunk
+148,Vulnerability Management
+148,Problem Solving
+148,Cross-functional Collaboration
+149,Email Campaigns
+149,CRM
+149,Copywriting
+149,SEO
+149,Meta Ads
+149,SEM
+149,Social Media Marketing
+149,Cross-functional Collaboration
+149,Git
+150,Deep Learning
+150,NLP
+150,TensorFlow
+150,Pandas
+150,Machine Learning
+150,Scikit-Learn
+150,GitHub
+151,Ansible
+151,Terraform
+151,Bash
+151,Prometheus
+151,Kubernetes
+151,GitHub
+151,Critical Thinking
+152,Cypress
+152,Selenium
+152,Python
+152,API Testing
+152,Manual Testing
+152,Time Management
+153,Jira
+153,Manual Testing
+153,Postman
+153,TestNG
+153,Test Automation
+153,Agile Methodologies
+153,Communication
+154,Figma
+154,Interaction Design
+154,Wireframing
+154,HTML/CSS
+154,Prototyping
+154,User Journeys
+154,Agile Methodologies
+154,Team Leadership
+155,Flutter
+155,React Native
+155,Swift
+155,Android SDK
+155,CoreData
+155,Jetpack Compose
+155,Mobile UI
+155,Test Automation
+155,Python
+155,Jira
+155,Time Management
+156,Roadmapping
+156,SQL
+156,PRD Writing
+156,Scrum
+156,Product Strategy
+156,User Stories
+156,Agile
+156,Time Management
+156,Critical Thinking
+157,Financial Modeling
+157,SAP
+157,Power BI
+157,Corporate Finance
+157,Budgeting
+157,HubSpot
+157,Google Analytics
+157,CRM
+157,Communication
+158,Postman
+158,Manual Testing
+158,API Testing
+158,Test Automation
+158,Java
+158,Cypress
+158,Problem Solving
+159,Azure
+159,Prometheus
+159,AWS
+159,CI/CD
+159,Problem Solving
+159,Time Management
+160,Apache Spark
+160,AWS Redshift
+160,Scala
+160,Databricks
+160,SQL
+160,ETL
+160,Critical Thinking
+161,Tableau
+161,Power BI
+161,P&L Analysis
+161,Forecasting
+161,Agile Methodologies
+162,Forecasting
+162,SQL
+162,P&L Analysis
+162,Financial Modeling
+162,SAP
+162,Git
+163,PostgreSQL
+163,MySQL
+163,Node.js
+163,Python
+163,C#
+163,Django
+163,Critical Thinking
+164,Power BI
+164,Variance Analysis
+164,SAP
+164,Accounting
+164,Forecasting
+164,Time Management
+165,Python
+165,SIEM
+165,Splunk
+165,Vulnerability Management
+165,IAM
+165,Network Security
+165,Wireshark
+165,GitHub
+166,Django
+166,Python
+166,gRPC
+166,PostgreSQL
+166,Spring Boot
+166,Critical Thinking
+167,Sass
+167,Bootstrap
+167,Webpack
+167,Vue.js
+167,Jest
+167,Critical Thinking
+167,Git
+168,Usability Testing
+168,Interaction Design
+168,Wireframing
+168,Figma
+168,Adobe XD
+168,User Research
+168,Cross-functional Collaboration
+169,User Journeys
+169,Usability Testing
+169,User Research
+169,HTML/CSS
+169,Agile Methodologies
+170,User Research
+170,HTML/CSS
+170,Figma
+170,Interaction Design
+170,GitHub
+171,A/B Testing
+171,PRD Writing
+171,Product Analytics
+171,Stakeholder Management
+171,Problem Solving
+172,SwiftUI
+172,Kotlin
+172,Jetpack Compose
+172,Flutter
+172,Swift
+172,Android SDK
+172,iOS Development
+172,Django
+172,MongoDB
+172,Redis
+172,Problem Solving
+172,Communication
+173,Prototyping
+173,Design Systems
+173,HTML/CSS
+173,User Research
+173,Wireframing
+173,Interaction Design
+173,Figma
+173,Java
+173,TestNG
+173,Agile Methodologies
+174,Deep Learning
+174,SQL
+174,Data Analysis
+174,Machine Learning
+174,Python
+174,LLMs
+174,Scikit-Learn
+174,Git
+174,Agile Methodologies
+175,CI/CD
+175,Azure
+175,GitHub Actions
+175,Bash
+175,AWS
+175,Jenkins
+175,Stakeholder Management
+175,Scrum
+175,SQL
+175,Cross-functional Collaboration
+176,Data Analysis
+176,SQL
+176,Pandas
+176,LLMs
+176,OpenCV
+176,Git
+176,Team Leadership
+177,TensorFlow
+177,Pandas
+177,PyTorch
+177,NumPy
+177,Python
+177,Scikit-Learn
+177,GCP
+177,Prometheus
+177,Grafana
+177,Agile Methodologies
+178,Product Analytics
+178,Stakeholder Management
+178,Product Strategy
+178,Jira
+178,Roadmapping
+178,A/B Testing
+178,Git
+178,Communication
+179,Spring Boot
+179,Node.js
+179,FastAPI
+179,.NET Core
+179,PostgreSQL
+179,REST APIs
+179,Communication
+179,GitHub
+180,Test Automation
+180,Manual Testing
+180,JUnit
+180,TestNG
+180,Java
+180,Git
+180,Cross-functional Collaboration
+181,Pandas
+181,Scikit-Learn
+181,Python
+181,LLMs
+181,SQL
+181,Deep Learning
+181,Statistics
+181,Problem Solving
+181,Time Management
+182,SQL
+182,PyTorch
+182,NLP
+182,LLMs
+182,NumPy
+182,Data Analysis
+182,Git
+183,CoreData
+183,Kotlin
+183,iOS Development
+183,Firebase
+183,React Native
+183,Docker
+183,Kubernetes
+183,AWS
+183,GitHub
+183,Agile Methodologies
+184,P&L Analysis
+184,Forecasting
+184,Excel (VBA)
+184,Financial Modeling
+184,Tableau
+184,Corporate Finance
+184,Critical Thinking
+185,PyTorch
+185,LLMs
+185,Machine Learning
+185,Python
+185,NLP
+185,Problem Solving
+185,Agile Methodologies
+186,Google Analytics
+186,Meta Ads
+186,HubSpot
+186,Email Campaigns
+186,SEO
+186,Social Media Marketing
+186,SEM
+186,Corporate Finance
+186,Problem Solving
+186,Critical Thinking
+187,Apache Spark
+187,Kafka
+187,Databricks
+187,SQL
+187,AWS Redshift
+187,Python
+187,Google Ads
+187,Agile Methodologies
+187,GitHub
+188,Vulnerability Management
+188,Splunk
+188,Linux
+188,Ethical Hacking
+188,Incident Response
+188,SIEM
+188,Penetration Testing
+188,Problem Solving
+188,GitHub
+189,Google Ads
+189,Content Marketing
+189,Social Media Marketing
+189,CRM
+189,HubSpot
+189,Problem Solving
+189,GitHub
+190,NLP
+190,Machine Learning
+190,SQL
+190,Scikit-Learn
+190,Deep Learning
+190,OpenCV
+190,Time Management
+190,Critical Thinking
+191,Playwright
+191,Test Automation
+191,Python
+191,Selenium
+191,Java
+191,Wireframing
+191,Design Systems
+191,Agile Methodologies
+192,Firewalls
+192,Splunk
+192,Network Security
+192,IAM
+192,Time Management
+192,Communication
+193,Linux
+193,Firewalls
+193,IAM
+193,Python
+193,Ethical Hacking
+193,Incident Response
+193,Test Automation
+193,Java
+193,Critical Thinking
+194,Jira
+194,Stakeholder Management
+194,A/B Testing
+194,Roadmapping
+194,PRD Writing
+194,Product Analytics
+194,GitHub
+195,Data Analysis
+195,NumPy
+195,SQL
+195,Machine Learning
+195,Scikit-Learn
+195,TensorFlow
+195,Python
+195,Adobe XD
+195,HTML/CSS
+195,User Journeys
+195,Critical Thinking
+196,Django
+196,Spring Boot
+196,gRPC
+196,Java
+196,FastAPI
+196,Node.js
+196,GitHub
+197,Mobile UI
+197,Android SDK
+197,SwiftUI
+197,Jetpack Compose
+197,Firebase
+197,CoreData
+197,Flutter
+197,Cross-functional Collaboration
+197,Problem Solving
+198,REST APIs
+198,Go
+198,Redis
+198,Express.js
+198,C#
+198,OpenCV
+198,NumPy
+198,Git
+199,SAP
+199,Variance Analysis
+199,Financial Modeling
+199,Accounting
+199,Cross-functional Collaboration
+199,GitHub
+200,Sass
+200,TypeScript
+200,Vue.js
+200,Jest
+200,Redux
+200,Bootstrap
+200,Next.js
+200,GitHub
+200,Cross-functional Collaboration
+201,CI/CD
+201,Azure
+201,GitHub Actions
+201,Docker
+201,Terraform
+201,Jenkins
+201,Critical Thinking
+202,Forecasting
+202,Budgeting
+202,Corporate Finance
+202,Tableau
+202,Power BI
+202,Variance Analysis
+202,HubSpot
+202,Google Analytics
+202,CRM
+202,Communication
+202,Git
+203,User Stories
+203,A/B Testing
+203,SQL
+203,Jira
+203,Roadmapping
+203,PRD Writing
+203,Stakeholder Management
+203,Problem Solving
+203,Cross-functional Collaboration
+204,User Stories
+204,Agile
+204,Jira
+204,Product Strategy
+204,PRD Writing
+204,SQL
+204,Cross-functional Collaboration
+204,GitHub
+205,Corporate Finance
+205,SAP
+205,Variance Analysis
+205,Budgeting
+205,Excel (VBA)
+205,SQL
+205,Power BI
+205,Cross-functional Collaboration
+205,Critical Thinking
+206,iOS Development
+206,Flutter
+206,CoreData
+206,Swift
+206,Kotlin
+206,React Native
+206,Mobile UI
+206,Git
+207,Cypress
+207,Postman
+207,API Testing
+207,Python
+207,User Stories
+207,SQL
+207,Team Leadership
+208,Python
+208,LLMs
+208,TensorFlow
+208,Deep Learning
+208,Machine Learning
+208,GitHub
+208,Git
+209,Python
+209,Data Warehousing
+209,Scala
+209,Databricks
+209,ETL
+209,Ethical Hacking
+209,Incident Response
+209,Network Security
+209,Agile Methodologies
+210,A/B Testing
+210,Roadmapping
+210,Stakeholder Management
+210,Product Analytics
+210,Agile
+210,Product Strategy
+210,Communication
+210,Problem Solving
+211,ETL
+211,Kafka
+211,SQL
+211,Python
+211,AWS Redshift
+211,Agile Methodologies
+211,Time Management
+212,Tableau
+212,Excel (VBA)
+212,SQL
+212,Budgeting
+212,Communication
+213,Java
+213,Postman
+213,Playwright
+213,Python
+213,Selenium
+213,Team Leadership
+214,Design Systems
+214,Adobe XD
+214,Figma
+214,Wireframing
+214,User Research
+214,Interaction Design
+214,Time Management
+214,Team Leadership
+215,PyTorch
+215,Machine Learning
+215,OpenCV
+215,Pandas
+215,Team Leadership
+216,Wireframing
+216,HTML/CSS
+216,Prototyping
+216,User Research
+216,User Journeys
+216,Critical Thinking
+217,dbt
+217,Airflow
+217,Data Warehousing
+217,Apache Spark
+217,Scala
+217,AWS Redshift
+217,SQL
+217,Communication
+218,Jira
+218,User Stories
+218,Product Analytics
+218,Product Strategy
+218,Scrum
+218,Agile
+218,Agile Methodologies
+218,Critical Thinking
+219,Python
+219,Manual Testing
+219,API Testing
+219,Cypress
+219,dbt
+219,Snowflake
+219,Problem Solving
+219,Git
+220,Spring Boot
+220,PostgreSQL
+220,Django
+220,C#
+220,Network Security
+220,Team Leadership
+220,Git
+221,Tableau
+221,SAP
+221,P&L Analysis
+221,Budgeting
+221,Time Management
+221,Team Leadership
+222,Bootstrap
+222,Sass
+222,Tailwind CSS
+222,Jest
+222,CSS3
+222,JavaScript
+222,HTML5
+222,Team Leadership
+222,Communication
+223,A/B Testing
+223,Stakeholder Management
+223,Agile
+223,Product Strategy
+223,Jira
+223,SQL
+223,Git
+224,Design Systems
+224,Adobe XD
+224,Usability Testing
+224,Figma
+224,Wireframing
+224,HTML/CSS
+224,User Journeys
+224,Power BI
+224,Accounting
+224,Communication
+225,Pandas
+225,Python
+225,LLMs
+225,Machine Learning
+225,Cross-functional Collaboration
+225,Problem Solving
+226,SIEM
+226,Firewalls
+226,Splunk
+226,Penetration Testing
+226,Linux
+226,Communication
+226,Critical Thinking
+227,Wireshark
+227,Incident Response
+227,Linux
+227,Python
+227,SIEM
+227,Communication
+227,Cross-functional Collaboration
+228,Test Automation
+228,Cypress
+228,Java
+228,Python
+228,Playwright
+228,Selenium
+228,Problem Solving
+228,Team Leadership
+229,TestNG
+229,API Testing
+229,Jira
+229,JUnit
+229,Selenium
+229,Playwright
+229,GitHub
+229,Git
+230,dbt
+230,Data Warehousing
+230,Python
+230,Kafka
+230,BigQuery
+230,ETL
+230,Scala
+230,Critical Thinking
+230,GitHub
+231,Django
+231,MongoDB
+231,Node.js
+231,C#
+231,Python
+231,gRPC
+231,Cross-functional Collaboration
+231,Team Leadership
+232,SQL
+232,Databricks
+232,Snowflake
+232,Apache Spark
+232,Data Warehousing
+232,AWS Redshift
+232,Agile Methodologies
+232,GitHub
+233,Product Strategy
+233,Scrum
+233,A/B Testing
+233,Agile
+233,User Stories
+233,PRD Writing
+233,Jira
+233,Data Warehousing
+233,SQL
+233,BigQuery
+233,GitHub
+234,Sass
+234,HTML5
+234,Bootstrap
+234,React
+234,Git
+235,Interaction Design
+235,Figma
+235,Prototyping
+235,Design Systems
+235,React
+235,Tailwind CSS
+235,Next.js
+235,Git
+236,Swift
+236,Flutter
+236,Jetpack Compose
+236,CoreData
+236,React Native
+236,Critical Thinking
+237,Cypress
+237,Python
+237,API Testing
+237,Java
+237,GitHub
+237,Time Management
+238,JavaScript
+238,Bootstrap
+238,Vue.js
+238,Vite
+238,Sass
+238,Python
+238,Communication
+239,Docker
+239,GitHub Actions
+239,Ansible
+239,GCP
+239,Jenkins
+239,Bash
+239,Kubernetes
+239,Git
+240,Redis
+240,Go
+240,Node.js
+240,C#
+240,MongoDB
+240,Problem Solving
+241,Email Campaigns
+241,SEO
+241,Copywriting
+241,CRM
+241,Content Marketing
+241,HubSpot
+241,SEM
+241,Team Leadership
+242,Google Ads
+242,CRM
+242,Email Campaigns
+242,SEO
+242,Agile Methodologies
+243,Excel (VBA)
+243,Forecasting
+243,P&L Analysis
+243,Variance Analysis
+243,SQL
+243,Budgeting
+243,Tableau
+243,Communication
+244,Interaction Design
+244,Usability Testing
+244,User Journeys
+244,Wireframing
+244,User Research
+244,Design Systems
+244,Figma
+244,Critical Thinking
+244,Team Leadership
+245,Jetpack Compose
+245,Kotlin
+245,iOS Development
+245,CoreData
+245,SwiftUI
+245,Firebase
+245,Flutter
+245,Adobe XD
+245,Wireframing
+245,User Research
+245,Agile Methodologies
+246,Budgeting
+246,Tableau
+246,Power BI
+246,Variance Analysis
+246,P&L Analysis
+246,Time Management
+247,AWS
+247,Linux
+247,Grafana
+247,Kubernetes
+247,CI/CD
+247,Problem Solving
+248,CSS3
+248,React
+248,Redux
+248,Next.js
+248,Tailwind CSS
+248,Cross-functional Collaboration
+249,Redux
+249,Bootstrap
+249,GraphQL
+249,Sass
+249,Git
+249,Communication
+250,Express.js
+250,Redis
+250,gRPC
+250,Django
+250,MySQL
+250,PostgreSQL
+250,Python
+250,Problem Solving
+250,Critical Thinking
+251,Google Ads
+251,Email Campaigns
+251,HubSpot
+251,Google Analytics
+251,CRM
+251,Social Media Marketing
+251,SEO
+251,GitHub
+252,Manual Testing
+252,Cypress
+252,Playwright
+252,JUnit
+252,Java
+252,Python
+252,TestNG
+252,Git
+252,Agile Methodologies
+253,Redux
+253,CSS3
+253,Webpack
+253,Jest
+253,GraphQL
+253,Bash
+253,Jenkins
+253,Communication
+254,Statistics
+254,TensorFlow
+254,OpenCV
+254,Python
+254,Pandas
+254,Scikit-Learn
+254,LLMs
+254,SQL
+254,Critical Thinking
+255,Pandas
+255,LLMs
+255,OpenCV
+255,Data Analysis
+255,Statistics
+255,Deep Learning
+255,NumPy
+255,Team Leadership
+255,Time Management
+256,Forecasting
+256,P&L Analysis
+256,Variance Analysis
+256,Financial Modeling
+256,Budgeting
+256,Tableau
+256,Accounting
+256,Cross-functional Collaboration
+257,SQL
+257,Airflow
+257,Databricks
+257,Scala
+257,Penetration Testing
+257,Git
+257,Problem Solving
+258,Node.js
+258,Java
+258,MongoDB
+258,Express.js
+258,MySQL
+258,Time Management
+258,Problem Solving

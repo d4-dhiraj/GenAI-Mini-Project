@@ -12,7 +12,13 @@ const interviewRouter = express.Router()
  * @description generate new interview report on the basis of user self description,resume pdf and job description.
  * @access private
  */
-interviewRouter.post("/", authMiddleware.authUser, upload.single("resume"), interviewController.generateInterViewReportController)
+interviewRouter.post("/", authMiddleware.authUser, upload.single("resume"), async (req, res, next) => {
+	try {
+		await interviewController.generateInterViewReportController(req, res)
+	} catch (error) {
+		next(error)
+	}
+})
 
 /**
  * @route GET /api/interview/report/:interviewId
@@ -35,7 +41,13 @@ interviewRouter.get("/", authMiddleware.authUser, interviewController.getAllInte
  * @description generate resume pdf on the basis of user self description, resume content and job description.
  * @access private
  */
-interviewRouter.post("/resume/pdf/:interviewReportId", authMiddleware.authUser, interviewController.generateResumePdfController)
+interviewRouter.post("/resume/pdf/:interviewReportId", authMiddleware.authUser, async (req, res, next) => {
+	try {
+		await interviewController.generateResumePdfController(req, res)
+	} catch (error) {
+		next(error)
+	}
+})
 
 
 

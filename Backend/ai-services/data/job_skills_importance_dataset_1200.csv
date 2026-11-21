@@ -1,0 +1,1204 @@
+job_id,job_title,skill,importance
+1,Cybersecurity Analyst,SIEM,high
+1,Cybersecurity Analyst,Network Security,high
+1,Cybersecurity Analyst,Vulnerability Assessment,high
+1,Cybersecurity Analyst,Firewalls,high
+1,Cybersecurity Analyst,Penetration Testing,medium
+1,Cybersecurity Analyst,Python,medium
+1,Cybersecurity Analyst,Splunk,medium
+1,Cybersecurity Analyst,CISSP,low
+1,Cybersecurity Analyst,Zero Trust,low
+2,Full Stack Engineer,React,high
+2,Full Stack Engineer,TypeScript,high
+2,Full Stack Engineer,JavaScript,high
+2,Full Stack Engineer,MongoDB,medium
+2,Full Stack Engineer,Docker,medium
+2,Full Stack Engineer,System Design,low
+3,QA / Automation Engineer,Python,high
+3,QA / Automation Engineer,Playwright,high
+3,QA / Automation Engineer,Jest,medium
+3,QA / Automation Engineer,Jira,medium
+3,QA / Automation Engineer,CI/CD Integration,medium
+3,QA / Automation Engineer,Postman,medium
+3,QA / Automation Engineer,LoadRunner,low
+3,QA / Automation Engineer,Appium,low
+4,QA / Automation Engineer,Python,high
+4,QA / Automation Engineer,Playwright,high
+4,QA / Automation Engineer,Test Automation,high
+4,QA / Automation Engineer,Selenium,high
+4,QA / Automation Engineer,Jira,medium
+4,QA / Automation Engineer,TestNG,medium
+4,QA / Automation Engineer,Jest,medium
+4,QA / Automation Engineer,Git,low
+4,QA / Automation Engineer,LoadRunner,low
+5,Data Scientist,Scikit-Learn,high
+5,Data Scientist,Machine Learning,high
+5,Data Scientist,Python,high
+5,Data Scientist,Data Visualization,medium
+5,Data Scientist,AWS,medium
+5,Data Scientist,Git,low
+5,Data Scientist,NLP,low
+6,Frontend Engineer,React,high
+6,Frontend Engineer,JavaScript,high
+6,Frontend Engineer,HTML5,high
+6,Frontend Engineer,Webpack,medium
+6,Frontend Engineer,Responsive Design,medium
+6,Frontend Engineer,Figma,low
+6,Frontend Engineer,Storybook,low
+7,Financial Analyst,Forecasting,high
+7,Financial Analyst,Excel (VBA/Macros),high
+7,Financial Analyst,SAP,medium
+7,Financial Analyst,Power BI,medium
+7,Financial Analyst,Variance Analysis,medium
+7,Financial Analyst,Python,low
+7,Financial Analyst,Data Analysis,low
+7,Financial Analyst,Valuation,low
+8,Mobile App Developer (iOS/Android),Swift,high
+8,Mobile App Developer (iOS/Android),iOS Development,high
+8,Mobile App Developer (iOS/Android),Flutter,high
+8,Mobile App Developer (iOS/Android),React Native,high
+8,Mobile App Developer (iOS/Android),CoreData,medium
+8,Mobile App Developer (iOS/Android),State Management,medium
+8,Mobile App Developer (iOS/Android),Redux,medium
+8,Mobile App Developer (iOS/Android),Jetpack Compose,medium
+8,Mobile App Developer (iOS/Android),SQLite,low
+8,Mobile App Developer (iOS/Android),GraphQL,low
+9,Data Engineer,Apache Spark,high
+9,Data Engineer,ETL Pipelines,high
+9,Data Engineer,Apache Airflow,medium
+9,Data Engineer,Data Warehousing,medium
+9,Data Engineer,Hive,low
+9,Data Engineer,Data Modeling,low
+10,Mobile App Developer (iOS/Android),React Native,high
+10,Mobile App Developer (iOS/Android),Android SDK,high
+10,Mobile App Developer (iOS/Android),Swift,high
+10,Mobile App Developer (iOS/Android),Jetpack Compose,medium
+10,Mobile App Developer (iOS/Android),CoreData,medium
+10,Mobile App Developer (iOS/Android),CI/CD for Mobile,low
+11,Digital Marketing Specialist,Social Media Marketing,high
+11,Digital Marketing Specialist,Google Analytics,high
+11,Digital Marketing Specialist,HubSpot,medium
+11,Digital Marketing Specialist,Email Marketing,medium
+11,Digital Marketing Specialist,Meta Ads,medium
+11,Digital Marketing Specialist,Conversion Rate Optimization,low
+12,Backend Engineer,Docker,high
+12,Backend Engineer,REST APIs,high
+12,Backend Engineer,MongoDB,medium
+12,Backend Engineer,CI/CD,medium
+12,Backend Engineer,GraphQL,medium
+12,Backend Engineer,Redis,medium
+12,Backend Engineer,OAuth2,low
+12,Backend Engineer,Kubernetes,low
+13,Financial Analyst,SQL,high
+13,Financial Analyst,Forecasting,high
+13,Financial Analyst,Excel (VBA/Macros),high
+13,Financial Analyst,Financial Modeling,high
+13,Financial Analyst,Tableau,medium
+13,Financial Analyst,Corporate Finance,medium
+13,Financial Analyst,Valuation,low
+13,Financial Analyst,Data Analysis,low
+13,Financial Analyst,Bloomberg Terminal,low
+14,Machine Learning Engineer,PyTorch,high
+14,Machine Learning Engineer,Model Deployment,high
+14,Machine Learning Engineer,Python,high
+14,Machine Learning Engineer,MLOps,high
+14,Machine Learning Engineer,MLflow,medium
+14,Machine Learning Engineer,Kubeflow,medium
+14,Machine Learning Engineer,CUDA,low
+14,Machine Learning Engineer,Spark,low
+14,Machine Learning Engineer,C++,low
+15,Mobile App Developer (iOS/Android),Kotlin,high
+15,Mobile App Developer (iOS/Android),React Native,high
+15,Mobile App Developer (iOS/Android),Redux,medium
+15,Mobile App Developer (iOS/Android),State Management,medium
+15,Mobile App Developer (iOS/Android),CoreData,medium
+15,Mobile App Developer (iOS/Android),App Store Deployment,low
+15,Mobile App Developer (iOS/Android),GraphQL,low
+15,Mobile App Developer (iOS/Android),CI/CD for Mobile,low
+16,QA / Automation Engineer,Test Automation,high
+16,QA / Automation Engineer,Cypress,high
+16,QA / Automation Engineer,Playwright,high
+16,QA / Automation Engineer,Jira,medium
+16,QA / Automation Engineer,Postman,medium
+16,QA / Automation Engineer,TestNG,medium
+16,QA / Automation Engineer,CI/CD Integration,medium
+16,QA / Automation Engineer,Appium,low
+16,QA / Automation Engineer,LoadRunner,low
+17,Frontend Engineer,HTML5,high
+17,Frontend Engineer,Tailwind CSS,high
+17,Frontend Engineer,React,high
+17,Frontend Engineer,TypeScript,high
+17,Frontend Engineer,Jest,medium
+17,Frontend Engineer,Webpack,medium
+17,Frontend Engineer,Vue.js,medium
+17,Frontend Engineer,Sass/SCSS,low
+17,Frontend Engineer,WebSockets,low
+17,Frontend Engineer,PWA,low
+18,Frontend Engineer,Next.js,high
+18,Frontend Engineer,TypeScript,high
+18,Frontend Engineer,Responsive Design,medium
+18,Frontend Engineer,Jest,medium
+18,Frontend Engineer,Vue.js,medium
+18,Frontend Engineer,WebSockets,low
+18,Frontend Engineer,Vite,low
+19,Frontend Engineer,CSS3,high
+19,Frontend Engineer,Next.js,high
+19,Frontend Engineer,Redux,medium
+19,Frontend Engineer,Webpack,medium
+19,Frontend Engineer,Responsive Design,medium
+19,Frontend Engineer,REST APIs,medium
+19,Frontend Engineer,Storybook,low
+19,Frontend Engineer,PWA,low
+20,Full Stack Engineer,TypeScript,high
+20,Full Stack Engineer,React,high
+20,Full Stack Engineer,AWS,medium
+20,Full Stack Engineer,Express.js,medium
+20,Full Stack Engineer,MongoDB,medium
+20,Full Stack Engineer,GraphQL,low
+20,Full Stack Engineer,CI/CD,low
+20,Full Stack Engineer,Webpack,low
+21,Data Scientist,Scikit-Learn,high
+21,Data Scientist,SQL,high
+21,Data Scientist,Statistics,medium
+21,Data Scientist,AWS,medium
+21,Data Scientist,Spark,medium
+21,Data Scientist,Deep Learning,medium
+21,Data Scientist,NLP,low
+22,Frontend Engineer,Tailwind CSS,high
+22,Frontend Engineer,Next.js,high
+22,Frontend Engineer,Jest,medium
+22,Frontend Engineer,Vue.js,medium
+22,Frontend Engineer,Redux,medium
+22,Frontend Engineer,Responsive Design,medium
+22,Frontend Engineer,Storybook,low
+22,Frontend Engineer,PWA,low
+22,Frontend Engineer,Cypress,low
+23,Financial Analyst,Financial Modeling,high
+23,Financial Analyst,Financial Reporting,high
+23,Financial Analyst,SAP,medium
+23,Financial Analyst,Power BI,medium
+23,Financial Analyst,Valuation,low
+24,Machine Learning Engineer,Python,high
+24,Machine Learning Engineer,TensorFlow,high
+24,Machine Learning Engineer,ONNX,medium
+24,Machine Learning Engineer,AWS SageMaker,medium
+24,Machine Learning Engineer,Kubeflow,medium
+24,Machine Learning Engineer,Feature Stores,medium
+24,Machine Learning Engineer,Spark,low
+25,Product Manager,User Stories,high
+25,Product Manager,Stakeholder Management,high
+25,Product Manager,Product Analytics,medium
+25,Product Manager,Market Research,medium
+25,Product Manager,Figma,low
+25,Product Manager,PRD Writing,low
+25,Product Manager,Go-To-Market Strategy,low
+26,Machine Learning Engineer,PyTorch,high
+26,Machine Learning Engineer,MLOps,high
+26,Machine Learning Engineer,MLflow,medium
+26,Machine Learning Engineer,AWS SageMaker,medium
+26,Machine Learning Engineer,ONNX,medium
+26,Machine Learning Engineer,Git,low
+27,Digital Marketing Specialist,SEO,high
+27,Digital Marketing Specialist,Google Ads,high
+27,Digital Marketing Specialist,Content Marketing,high
+27,Digital Marketing Specialist,Email Marketing,medium
+27,Digital Marketing Specialist,HubSpot,medium
+27,Digital Marketing Specialist,CRM,low
+27,Digital Marketing Specialist,Looker Studio,low
+28,Frontend Engineer,CSS3,high
+28,Frontend Engineer,Next.js,high
+28,Frontend Engineer,Tailwind CSS,high
+28,Frontend Engineer,GraphQL,medium
+28,Frontend Engineer,REST APIs,medium
+28,Frontend Engineer,PWA,low
+28,Frontend Engineer,Storybook,low
+29,Frontend Engineer,React,high
+29,Frontend Engineer,JavaScript,high
+29,Frontend Engineer,Tailwind CSS,high
+29,Frontend Engineer,GraphQL,medium
+29,Frontend Engineer,REST APIs,medium
+29,Frontend Engineer,Redux,medium
+29,Frontend Engineer,Webpack,medium
+29,Frontend Engineer,Sass/SCSS,low
+29,Frontend Engineer,Storybook,low
+30,Frontend Engineer,JavaScript,high
+30,Frontend Engineer,HTML5,high
+30,Frontend Engineer,REST APIs,medium
+30,Frontend Engineer,Redux,medium
+30,Frontend Engineer,Vite,low
+30,Frontend Engineer,Cypress,low
+31,Database Administrator (DBA),SQL Optimization,high
+31,Database Administrator (DBA),Oracle DB,high
+31,Database Administrator (DBA),MySQL,high
+31,Database Administrator (DBA),PostgreSQL,high
+31,Database Administrator (DBA),NoSQL,medium
+31,Database Administrator (DBA),Performance Tuning,medium
+31,Database Administrator (DBA),Database Security,medium
+31,Database Administrator (DBA),Backup & Recovery,medium
+31,Database Administrator (DBA),Bash Scripting,low
+31,Database Administrator (DBA),MongoDB,low
+31,Database Administrator (DBA),High Availability,low
+32,Cloud Architect,AWS,high
+32,Cloud Architect,Security Architecture,high
+32,Cloud Architect,Cloud Infrastructure,high
+32,Cloud Architect,Networking,medium
+32,Cloud Architect,Azure,medium
+32,Cloud Architect,Microservices,medium
+32,Cloud Architect,GCP,medium
+32,Cloud Architect,IaC,low
+33,Mobile App Developer (iOS/Android),React Native,high
+33,Mobile App Developer (iOS/Android),Flutter,high
+33,Mobile App Developer (iOS/Android),Kotlin,high
+33,Mobile App Developer (iOS/Android),Swift,high
+33,Mobile App Developer (iOS/Android),TypeScript,medium
+33,Mobile App Developer (iOS/Android),REST APIs,medium
+33,Mobile App Developer (iOS/Android),State Management,medium
+33,Mobile App Developer (iOS/Android),Firebase,low
+34,Financial Analyst,Financial Reporting,high
+34,Financial Analyst,Forecasting,high
+34,Financial Analyst,Corporate Finance,medium
+34,Financial Analyst,Variance Analysis,medium
+34,Financial Analyst,Power BI,medium
+34,Financial Analyst,SAP,medium
+34,Financial Analyst,Data Analysis,low
+35,Cloud Architect,Terraform,high
+35,Cloud Architect,Security Architecture,high
+35,Cloud Architect,AWS,high
+35,Cloud Architect,Cloud Infrastructure,high
+35,Cloud Architect,Kubernetes,medium
+35,Cloud Architect,Cost Optimization,medium
+35,Cloud Architect,Azure,medium
+35,Cloud Architect,Microservices,medium
+35,Cloud Architect,Python,low
+35,Cloud Architect,Serverless,low
+35,Cloud Architect,Compliance,low
+36,Data Engineer,PostgreSQL,high
+36,Data Engineer,Snowflake,high
+36,Data Engineer,Python,high
+36,Data Engineer,Apache Spark,high
+36,Data Engineer,BigQuery,medium
+36,Data Engineer,Apache Airflow,medium
+36,Data Engineer,AWS Redshift,medium
+36,Data Engineer,Data Warehousing,medium
+36,Data Engineer,Databricks,low
+36,Data Engineer,Hive,low
+37,Cybersecurity Analyst,Network Security,high
+37,Cybersecurity Analyst,Incident Response,high
+37,Cybersecurity Analyst,Firewalls,high
+37,Cybersecurity Analyst,Penetration Testing,medium
+37,Cybersecurity Analyst,Splunk,medium
+37,Cybersecurity Analyst,ISO 27001,low
+37,Cybersecurity Analyst,Cloud Security,low
+37,Cybersecurity Analyst,Linux,low
+38,Financial Analyst,Excel (VBA/Macros),high
+38,Financial Analyst,Forecasting,high
+38,Financial Analyst,Financial Modeling,high
+38,Financial Analyst,SAP,medium
+38,Financial Analyst,Corporate Finance,medium
+38,Financial Analyst,Power BI,medium
+38,Financial Analyst,Python,low
+39,Backend Engineer,PostgreSQL,high
+39,Backend Engineer,Python,high
+39,Backend Engineer,REST APIs,high
+39,Backend Engineer,GraphQL,medium
+39,Backend Engineer,AWS,medium
+39,Backend Engineer,OAuth2,low
+40,Database Administrator (DBA),Oracle DB,high
+40,Database Administrator (DBA),MySQL,high
+40,Database Administrator (DBA),NoSQL,medium
+40,Database Administrator (DBA),Performance Tuning,medium
+40,Database Administrator (DBA),Database Security,medium
+40,Database Administrator (DBA),Linux,medium
+40,Database Administrator (DBA),AWS RDS,low
+41,Cloud Architect,Cloud Infrastructure,high
+41,Cloud Architect,Terraform,high
+41,Cloud Architect,AWS,high
+41,Cloud Architect,Security Architecture,high
+41,Cloud Architect,Networking,medium
+41,Cloud Architect,Azure,medium
+41,Cloud Architect,Microservices,medium
+41,Cloud Architect,Docker,low
+41,Cloud Architect,Disaster Recovery,low
+42,Database Administrator (DBA),SQL Optimization,high
+42,Database Administrator (DBA),Database Replication,high
+42,Database Administrator (DBA),NoSQL,medium
+42,Database Administrator (DBA),Database Security,medium
+42,Database Administrator (DBA),Backup & Recovery,medium
+42,Database Administrator (DBA),Python,low
+43,Full Stack Engineer,React,high
+43,Full Stack Engineer,JavaScript,high
+43,Full Stack Engineer,Node.js,high
+43,Full Stack Engineer,Tailwind CSS,medium
+43,Full Stack Engineer,MongoDB,medium
+43,Full Stack Engineer,Next.js,medium
+43,Full Stack Engineer,Docker,medium
+43,Full Stack Engineer,Redis,low
+43,Full Stack Engineer,Prisma,low
+44,Mobile App Developer (iOS/Android),Kotlin,high
+44,Mobile App Developer (iOS/Android),Android SDK,high
+44,Mobile App Developer (iOS/Android),React Native,high
+44,Mobile App Developer (iOS/Android),Swift,high
+44,Mobile App Developer (iOS/Android),CoreData,medium
+44,Mobile App Developer (iOS/Android),REST APIs,medium
+44,Mobile App Developer (iOS/Android),GraphQL,low
+44,Mobile App Developer (iOS/Android),CI/CD for Mobile,low
+44,Mobile App Developer (iOS/Android),SQLite,low
+45,Cybersecurity Analyst,Incident Response,high
+45,Cybersecurity Analyst,Network Security,high
+45,Cybersecurity Analyst,SIEM,high
+45,Cybersecurity Analyst,Firewalls,high
+45,Cybersecurity Analyst,Splunk,medium
+45,Cybersecurity Analyst,Wireshark,medium
+45,Cybersecurity Analyst,Python,medium
+45,Cybersecurity Analyst,Threat Intelligence,medium
+45,Cybersecurity Analyst,Cloud Security,low
+45,Cybersecurity Analyst,ISO 27001,low
+45,Cybersecurity Analyst,CISSP,low
+46,Digital Marketing Specialist,Content Marketing,high
+46,Digital Marketing Specialist,Google Analytics,high
+46,Digital Marketing Specialist,Social Media Marketing,high
+46,Digital Marketing Specialist,Email Marketing,medium
+46,Digital Marketing Specialist,Copywriting,medium
+46,Digital Marketing Specialist,Canva,low
+46,Digital Marketing Specialist,A/B Testing,low
+47,Full Stack Engineer,JavaScript,high
+47,Full Stack Engineer,React,high
+47,Full Stack Engineer,PostgreSQL,high
+47,Full Stack Engineer,Express.js,medium
+47,Full Stack Engineer,Docker,medium
+47,Full Stack Engineer,Git,medium
+47,Full Stack Engineer,GraphQL,low
+47,Full Stack Engineer,CI/CD,low
+47,Full Stack Engineer,System Design,low
+48,Cybersecurity Analyst,Network Security,high
+48,Cybersecurity Analyst,Vulnerability Assessment,high
+48,Cybersecurity Analyst,Penetration Testing,medium
+48,Cybersecurity Analyst,IAM,medium
+48,Cybersecurity Analyst,Wireshark,medium
+48,Cybersecurity Analyst,Threat Intelligence,medium
+48,Cybersecurity Analyst,ISO 27001,low
+49,Mobile App Developer (iOS/Android),Kotlin,high
+49,Mobile App Developer (iOS/Android),iOS Development,high
+49,Mobile App Developer (iOS/Android),Flutter,high
+49,Mobile App Developer (iOS/Android),React Native,high
+49,Mobile App Developer (iOS/Android),Jetpack Compose,medium
+49,Mobile App Developer (iOS/Android),Redux,medium
+49,Mobile App Developer (iOS/Android),State Management,medium
+49,Mobile App Developer (iOS/Android),CoreData,medium
+49,Mobile App Developer (iOS/Android),SQLite,low
+50,QA / Automation Engineer,Test Automation,high
+50,QA / Automation Engineer,Java,high
+50,QA / Automation Engineer,Playwright,high
+50,QA / Automation Engineer,Python,high
+50,QA / Automation Engineer,Jest,medium
+50,QA / Automation Engineer,TestNG,medium
+50,QA / Automation Engineer,JMeter,low
+50,QA / Automation Engineer,Cucumber/BDD,low
+51,Cybersecurity Analyst,SIEM,high
+51,Cybersecurity Analyst,Vulnerability Assessment,high
+51,Cybersecurity Analyst,Wireshark,medium
+51,Cybersecurity Analyst,Penetration Testing,medium
+51,Cybersecurity Analyst,IAM,medium
+51,Cybersecurity Analyst,ISO 27001,low
+52,Mobile App Developer (iOS/Android),Kotlin,high
+52,Mobile App Developer (iOS/Android),Swift,high
+52,Mobile App Developer (iOS/Android),Redux,medium
+52,Mobile App Developer (iOS/Android),REST APIs,medium
+52,Mobile App Developer (iOS/Android),Jetpack Compose,medium
+52,Mobile App Developer (iOS/Android),TypeScript,medium
+52,Mobile App Developer (iOS/Android),SQLite,low
+53,Machine Learning Engineer,Python,high
+53,Machine Learning Engineer,MLOps,high
+53,Machine Learning Engineer,Feature Stores,medium
+53,Machine Learning Engineer,ONNX,medium
+53,Machine Learning Engineer,REST APIs,medium
+53,Machine Learning Engineer,TensorRT,low
+53,Machine Learning Engineer,Git,low
+54,Full Stack Engineer,JavaScript,high
+54,Full Stack Engineer,PostgreSQL,high
+54,Full Stack Engineer,TypeScript,high
+54,Full Stack Engineer,REST APIs,high
+54,Full Stack Engineer,Express.js,medium
+54,Full Stack Engineer,Docker,medium
+54,Full Stack Engineer,CI/CD,low
+54,Full Stack Engineer,System Design,low
+55,Backend Engineer,Python,high
+55,Backend Engineer,Node.js,high
+55,Backend Engineer,GraphQL,medium
+55,Backend Engineer,Kafka,medium
+55,Backend Engineer,CI/CD,medium
+55,Backend Engineer,Kubernetes,low
+56,Cybersecurity Analyst,SIEM,high
+56,Cybersecurity Analyst,Network Security,high
+56,Cybersecurity Analyst,Incident Response,high
+56,Cybersecurity Analyst,Vulnerability Assessment,high
+56,Cybersecurity Analyst,Threat Intelligence,medium
+56,Cybersecurity Analyst,Splunk,medium
+56,Cybersecurity Analyst,Wireshark,medium
+56,Cybersecurity Analyst,ISO 27001,low
+56,Cybersecurity Analyst,Linux,low
+57,UI/UX Designer,Wireframing,high
+57,UI/UX Designer,Prototyping,high
+57,UI/UX Designer,Information Architecture,medium
+57,UI/UX Designer,Adobe XD,medium
+57,UI/UX Designer,Design Systems,medium
+57,UI/UX Designer,User Personas,medium
+57,UI/UX Designer,Sketch,low
+57,UI/UX Designer,Design Thinking,low
+57,UI/UX Designer,Micro-interactions,low
+58,Frontend Engineer,JavaScript,high
+58,Frontend Engineer,HTML5,high
+58,Frontend Engineer,React,high
+58,Frontend Engineer,Next.js,high
+58,Frontend Engineer,Vue.js,medium
+58,Frontend Engineer,REST APIs,medium
+58,Frontend Engineer,Cypress,low
+59,Machine Learning Engineer,Model Deployment,high
+59,Machine Learning Engineer,Python,high
+59,Machine Learning Engineer,Docker,high
+59,Machine Learning Engineer,TensorFlow,high
+59,Machine Learning Engineer,Kubeflow,medium
+59,Machine Learning Engineer,Feature Stores,medium
+59,Machine Learning Engineer,MLflow,medium
+59,Machine Learning Engineer,REST APIs,medium
+59,Machine Learning Engineer,TensorRT,low
+59,Machine Learning Engineer,Git,low
+60,DevOps Engineer,CI/CD,high
+60,DevOps Engineer,Linux,high
+60,DevOps Engineer,Terraform,high
+60,DevOps Engineer,AWS,high
+60,DevOps Engineer,Ansible,medium
+60,DevOps Engineer,Jenkins,medium
+60,DevOps Engineer,Bash,medium
+60,DevOps Engineer,GitHub Actions,medium
+60,DevOps Engineer,Helm,low
+60,DevOps Engineer,Azure,low
+61,Cybersecurity Analyst,Firewalls,high
+61,Cybersecurity Analyst,SIEM,high
+61,Cybersecurity Analyst,Incident Response,high
+61,Cybersecurity Analyst,Network Security,high
+61,Cybersecurity Analyst,Splunk,medium
+61,Cybersecurity Analyst,Penetration Testing,medium
+61,Cybersecurity Analyst,ISO 27001,low
+62,Financial Analyst,Excel (VBA/Macros),high
+62,Financial Analyst,SQL,high
+62,Financial Analyst,Variance Analysis,medium
+62,Financial Analyst,SAP,medium
+62,Financial Analyst,Python,low
+63,Mobile App Developer (iOS/Android),React Native,high
+63,Mobile App Developer (iOS/Android),Kotlin,high
+63,Mobile App Developer (iOS/Android),REST APIs,medium
+63,Mobile App Developer (iOS/Android),Redux,medium
+63,Mobile App Developer (iOS/Android),GraphQL,low
+63,Mobile App Developer (iOS/Android),App Store Deployment,low
+64,UI/UX Designer,Figma,high
+64,UI/UX Designer,Usability Testing,high
+64,UI/UX Designer,Prototyping,high
+64,UI/UX Designer,User Research,high
+64,UI/UX Designer,Adobe XD,medium
+64,UI/UX Designer,Design Systems,medium
+64,UI/UX Designer,Principle,low
+65,Machine Learning Engineer,Docker,high
+65,Machine Learning Engineer,Python,high
+65,Machine Learning Engineer,PyTorch,high
+65,Machine Learning Engineer,ONNX,medium
+65,Machine Learning Engineer,AWS SageMaker,medium
+65,Machine Learning Engineer,Kubeflow,medium
+65,Machine Learning Engineer,MLflow,medium
+65,Machine Learning Engineer,Git,low
+66,UI/UX Designer,Wireframing,high
+66,UI/UX Designer,Prototyping,high
+66,UI/UX Designer,User Personas,medium
+66,UI/UX Designer,Design Systems,medium
+66,UI/UX Designer,Information Architecture,medium
+66,UI/UX Designer,Principle,low
+66,UI/UX Designer,Sketch,low
+67,DevOps Engineer,Linux,high
+67,DevOps Engineer,AWS,high
+67,DevOps Engineer,Kubernetes,high
+67,DevOps Engineer,CI/CD,high
+67,DevOps Engineer,Bash,medium
+67,DevOps Engineer,Jenkins,medium
+67,DevOps Engineer,Grafana,medium
+67,DevOps Engineer,CloudFormation,low
+67,DevOps Engineer,Python,low
+68,DevOps Engineer,CI/CD,high
+68,DevOps Engineer,Linux,high
+68,DevOps Engineer,AWS,high
+68,DevOps Engineer,Ansible,medium
+68,DevOps Engineer,Prometheus,medium
+68,DevOps Engineer,GitHub Actions,medium
+68,DevOps Engineer,GCP,low
+68,DevOps Engineer,CloudFormation,low
+69,UI/UX Designer,Prototyping,high
+69,UI/UX Designer,Wireframing,high
+69,UI/UX Designer,Usability Testing,high
+69,UI/UX Designer,Interaction Design,medium
+69,UI/UX Designer,Adobe XD,medium
+69,UI/UX Designer,Principle,low
+69,UI/UX Designer,Sketch,low
+70,QA / Automation Engineer,Java,high
+70,QA / Automation Engineer,Test Automation,high
+70,QA / Automation Engineer,TestNG,medium
+70,QA / Automation Engineer,CI/CD Integration,medium
+70,QA / Automation Engineer,SQL,low
+70,QA / Automation Engineer,Git,low
+71,DevOps Engineer,Docker,high
+71,DevOps Engineer,CI/CD,high
+71,DevOps Engineer,Kubernetes,high
+71,DevOps Engineer,Terraform,high
+71,DevOps Engineer,Bash,medium
+71,DevOps Engineer,GitHub Actions,medium
+71,DevOps Engineer,Jenkins,medium
+71,DevOps Engineer,Helm,low
+71,DevOps Engineer,ArgoCD,low
+72,Data Scientist,Python,high
+72,Data Scientist,Machine Learning,high
+72,Data Scientist,SQL,high
+72,Data Scientist,Spark,medium
+72,Data Scientist,AWS,medium
+72,Data Scientist,Feature Engineering,low
+72,Data Scientist,Docker,low
+73,Product Manager,Product Strategy,high
+73,Product Manager,Agile/Scrum,high
+73,Product Manager,User Stories,high
+73,Product Manager,Stakeholder Management,high
+73,Product Manager,SQL,medium
+73,Product Manager,Jira,medium
+73,Product Manager,PRD Writing,low
+73,Product Manager,Go-To-Market Strategy,low
+73,Product Manager,Figma,low
+74,Cloud Architect,Cloud Infrastructure,high
+74,Cloud Architect,Terraform,high
+74,Cloud Architect,Azure,medium
+74,Cloud Architect,GCP,medium
+74,Cloud Architect,Microservices,medium
+74,Cloud Architect,IaC,low
+74,Cloud Architect,Compliance,low
+75,Data Engineer,PostgreSQL,high
+75,Data Engineer,ETL Pipelines,high
+75,Data Engineer,Data Warehousing,medium
+75,Data Engineer,BigQuery,medium
+75,Data Engineer,dbt,medium
+75,Data Engineer,Presto,low
+75,Data Engineer,Scala,low
+75,Data Engineer,Kubernetes,low
+76,Financial Analyst,Forecasting,high
+76,Financial Analyst,Financial Reporting,high
+76,Financial Analyst,SQL,high
+76,Financial Analyst,Excel (VBA/Macros),high
+76,Financial Analyst,Power BI,medium
+76,Financial Analyst,SAP,medium
+76,Financial Analyst,Valuation,low
+77,Database Administrator (DBA),Database Replication,high
+77,Database Administrator (DBA),SQL Optimization,high
+77,Database Administrator (DBA),Oracle DB,high
+77,Database Administrator (DBA),Database Security,medium
+77,Database Administrator (DBA),Performance Tuning,medium
+77,Database Administrator (DBA),Backup & Recovery,medium
+77,Database Administrator (DBA),High Availability,low
+77,Database Administrator (DBA),Python,low
+78,Product Manager,Stakeholder Management,high
+78,Product Manager,User Stories,high
+78,Product Manager,A/B Testing,medium
+78,Product Manager,Market Research,medium
+78,Product Manager,Product Analytics,medium
+78,Product Manager,Jira,medium
+78,Product Manager,Wireframing,low
+78,Product Manager,Figma,low
+78,Product Manager,PRD Writing,low
+79,Frontend Engineer,CSS3,high
+79,Frontend Engineer,Next.js,high
+79,Frontend Engineer,Responsive Design,medium
+79,Frontend Engineer,Vue.js,medium
+79,Frontend Engineer,REST APIs,medium
+79,Frontend Engineer,Storybook,low
+79,Frontend Engineer,Figma,low
+80,QA / Automation Engineer,Java,high
+80,QA / Automation Engineer,Python,high
+80,QA / Automation Engineer,Selenium,high
+80,QA / Automation Engineer,CI/CD Integration,medium
+80,QA / Automation Engineer,API Testing,medium
+80,QA / Automation Engineer,Jira,medium
+80,QA / Automation Engineer,Cucumber/BDD,low
+80,QA / Automation Engineer,LoadRunner,low
+80,QA / Automation Engineer,Git,low
+81,Product Manager,Stakeholder Management,high
+81,Product Manager,User Stories,high
+81,Product Manager,Roadmapping,high
+81,Product Manager,Market Research,medium
+81,Product Manager,A/B Testing,medium
+81,Product Manager,Wireframing,low
+81,Product Manager,Go-To-Market Strategy,low
+81,Product Manager,Figma,low
+82,Data Scientist,SQL,high
+82,Data Scientist,PyTorch,high
+82,Data Scientist,Statistics,medium
+82,Data Scientist,Data Visualization,medium
+82,Data Scientist,Git,low
+83,Cybersecurity Analyst,Network Security,high
+83,Cybersecurity Analyst,SIEM,high
+83,Cybersecurity Analyst,Splunk,medium
+83,Cybersecurity Analyst,Penetration Testing,medium
+83,Cybersecurity Analyst,Zero Trust,low
+83,Cybersecurity Analyst,CISSP,low
+83,Cybersecurity Analyst,Linux,low
+84,Digital Marketing Specialist,Google Ads,high
+84,Digital Marketing Specialist,SEO,high
+84,Digital Marketing Specialist,PPC,medium
+84,Digital Marketing Specialist,HubSpot,medium
+84,Digital Marketing Specialist,Copywriting,medium
+84,Digital Marketing Specialist,A/B Testing,low
+85,Database Administrator (DBA),MySQL,high
+85,Database Administrator (DBA),PostgreSQL,high
+85,Database Administrator (DBA),Oracle DB,high
+85,Database Administrator (DBA),Database Security,medium
+85,Database Administrator (DBA),NoSQL,medium
+85,Database Administrator (DBA),Backup & Recovery,medium
+85,Database Administrator (DBA),Bash Scripting,low
+85,Database Administrator (DBA),AWS RDS,low
+85,Database Administrator (DBA),MongoDB,low
+86,Cybersecurity Analyst,Network Security,high
+86,Cybersecurity Analyst,Firewalls,high
+86,Cybersecurity Analyst,SIEM,high
+86,Cybersecurity Analyst,Python,medium
+86,Cybersecurity Analyst,Splunk,medium
+86,Cybersecurity Analyst,Threat Intelligence,medium
+86,Cybersecurity Analyst,Linux,low
+86,Cybersecurity Analyst,ISO 27001,low
+86,Cybersecurity Analyst,Zero Trust,low
+87,Digital Marketing Specialist,Social Media Marketing,high
+87,Digital Marketing Specialist,Google Ads,high
+87,Digital Marketing Specialist,Google Analytics,high
+87,Digital Marketing Specialist,Copywriting,medium
+87,Digital Marketing Specialist,Meta Ads,medium
+87,Digital Marketing Specialist,HubSpot,medium
+87,Digital Marketing Specialist,Canva,low
+87,Digital Marketing Specialist,CRM,low
+88,Cybersecurity Analyst,Incident Response,high
+88,Cybersecurity Analyst,SIEM,high
+88,Cybersecurity Analyst,Network Security,high
+88,Cybersecurity Analyst,Firewalls,high
+88,Cybersecurity Analyst,Python,medium
+88,Cybersecurity Analyst,Wireshark,medium
+88,Cybersecurity Analyst,IAM,medium
+88,Cybersecurity Analyst,CISSP,low
+89,Digital Marketing Specialist,Google Analytics,high
+89,Digital Marketing Specialist,SEO,high
+89,Digital Marketing Specialist,Google Ads,high
+89,Digital Marketing Specialist,HubSpot,medium
+89,Digital Marketing Specialist,Email Marketing,medium
+89,Digital Marketing Specialist,Copywriting,medium
+89,Digital Marketing Specialist,CRM,low
+90,Cybersecurity Analyst,Firewalls,high
+90,Cybersecurity Analyst,Network Security,high
+90,Cybersecurity Analyst,IAM,medium
+90,Cybersecurity Analyst,Threat Intelligence,medium
+90,Cybersecurity Analyst,Wireshark,medium
+90,Cybersecurity Analyst,CISSP,low
+90,Cybersecurity Analyst,Linux,low
+90,Cybersecurity Analyst,Cloud Security,low
+91,Financial Analyst,SQL,high
+91,Financial Analyst,Excel (VBA/Macros),high
+91,Financial Analyst,Financial Modeling,high
+91,Financial Analyst,Forecasting,high
+91,Financial Analyst,Power BI,medium
+91,Financial Analyst,Corporate Finance,medium
+91,Financial Analyst,Python,low
+91,Financial Analyst,Valuation,low
+91,Financial Analyst,Bloomberg Terminal,low
+92,Mobile App Developer (iOS/Android),React Native,high
+92,Mobile App Developer (iOS/Android),iOS Development,high
+92,Mobile App Developer (iOS/Android),CoreData,medium
+92,Mobile App Developer (iOS/Android),State Management,medium
+92,Mobile App Developer (iOS/Android),SQLite,low
+93,DevOps Engineer,Linux,high
+93,DevOps Engineer,Kubernetes,high
+93,DevOps Engineer,Terraform,high
+93,DevOps Engineer,Ansible,medium
+93,DevOps Engineer,GitHub Actions,medium
+93,DevOps Engineer,Grafana,medium
+93,DevOps Engineer,Istio,low
+94,Machine Learning Engineer,Model Deployment,high
+94,Machine Learning Engineer,MLOps,high
+94,Machine Learning Engineer,Docker,high
+94,Machine Learning Engineer,Python,high
+94,Machine Learning Engineer,Feature Stores,medium
+94,Machine Learning Engineer,ONNX,medium
+94,Machine Learning Engineer,Kubeflow,medium
+94,Machine Learning Engineer,AWS SageMaker,medium
+94,Machine Learning Engineer,System Design,low
+94,Machine Learning Engineer,CUDA,low
+94,Machine Learning Engineer,Git,low
+95,Mobile App Developer (iOS/Android),React Native,high
+95,Mobile App Developer (iOS/Android),Swift,high
+95,Mobile App Developer (iOS/Android),TypeScript,medium
+95,Mobile App Developer (iOS/Android),State Management,medium
+95,Mobile App Developer (iOS/Android),CI/CD for Mobile,low
+95,Mobile App Developer (iOS/Android),Firebase,low
+95,Mobile App Developer (iOS/Android),SQLite,low
+96,Frontend Engineer,Next.js,high
+96,Frontend Engineer,Tailwind CSS,high
+96,Frontend Engineer,Responsive Design,medium
+96,Frontend Engineer,Vue.js,medium
+96,Frontend Engineer,REST APIs,medium
+96,Frontend Engineer,Jest,medium
+96,Frontend Engineer,Vite,low
+97,Full Stack Engineer,React,high
+97,Full Stack Engineer,JavaScript,high
+97,Full Stack Engineer,Next.js,medium
+97,Full Stack Engineer,MongoDB,medium
+97,Full Stack Engineer,Jest,low
+97,Full Stack Engineer,Webpack,low
+97,Full Stack Engineer,Redis,low
+98,Data Scientist,Scikit-Learn,high
+98,Data Scientist,Machine Learning,high
+98,Data Scientist,PyTorch,high
+98,Data Scientist,Statistics,medium
+98,Data Scientist,TensorFlow,medium
+98,Data Scientist,Spark,medium
+98,Data Scientist,AWS,medium
+98,Data Scientist,Git,low
+98,Data Scientist,Docker,low
+98,Data Scientist,A/B Testing,low
+99,DevOps Engineer,CI/CD,high
+99,DevOps Engineer,Docker,high
+99,DevOps Engineer,AWS,high
+99,DevOps Engineer,GitHub Actions,medium
+99,DevOps Engineer,Bash,medium
+99,DevOps Engineer,Ansible,medium
+99,DevOps Engineer,Grafana,medium
+99,DevOps Engineer,Azure,low
+100,Data Scientist,Python,high
+100,Data Scientist,Machine Learning,high
+100,Data Scientist,Pandas,high
+100,Data Scientist,Scikit-Learn,high
+100,Data Scientist,Statistics,medium
+100,Data Scientist,Spark,medium
+100,Data Scientist,TensorFlow,medium
+100,Data Scientist,Docker,low
+100,Data Scientist,Tableau,low
+101,Digital Marketing Specialist,Social Media Marketing,high
+101,Digital Marketing Specialist,SEO,high
+101,Digital Marketing Specialist,Copywriting,medium
+101,Digital Marketing Specialist,HubSpot,medium
+101,Digital Marketing Specialist,Meta Ads,medium
+101,Digital Marketing Specialist,PPC,medium
+101,Digital Marketing Specialist,A/B Testing,low
+101,Digital Marketing Specialist,Canva,low
+102,QA / Automation Engineer,Java,high
+102,QA / Automation Engineer,Python,high
+102,QA / Automation Engineer,Cypress,high
+102,QA / Automation Engineer,API Testing,medium
+102,QA / Automation Engineer,CI/CD Integration,medium
+102,QA / Automation Engineer,Jira,medium
+102,QA / Automation Engineer,Appium,low
+102,QA / Automation Engineer,Git,low
+103,Full Stack Engineer,React,high
+103,Full Stack Engineer,JavaScript,high
+103,Full Stack Engineer,PostgreSQL,high
+103,Full Stack Engineer,AWS,medium
+103,Full Stack Engineer,Tailwind CSS,medium
+103,Full Stack Engineer,Webpack,low
+104,Cloud Architect,Security Architecture,high
+104,Cloud Architect,AWS,high
+104,Cloud Architect,System Design,high
+104,Cloud Architect,Kubernetes,medium
+104,Cloud Architect,Cost Optimization,medium
+104,Cloud Architect,Disaster Recovery,low
+104,Cloud Architect,Docker,low
+105,Mobile App Developer (iOS/Android),Flutter,high
+105,Mobile App Developer (iOS/Android),Kotlin,high
+105,Mobile App Developer (iOS/Android),React Native,high
+105,Mobile App Developer (iOS/Android),iOS Development,high
+105,Mobile App Developer (iOS/Android),REST APIs,medium
+105,Mobile App Developer (iOS/Android),Jetpack Compose,medium
+105,Mobile App Developer (iOS/Android),Redux,medium
+105,Mobile App Developer (iOS/Android),CoreData,medium
+105,Mobile App Developer (iOS/Android),App Store Deployment,low
+105,Mobile App Developer (iOS/Android),Firebase,low
+105,Mobile App Developer (iOS/Android),SQLite,low
+106,Machine Learning Engineer,Model Deployment,high
+106,Machine Learning Engineer,Docker,high
+106,Machine Learning Engineer,TensorFlow,high
+106,Machine Learning Engineer,Python,high
+106,Machine Learning Engineer,Feature Stores,medium
+106,Machine Learning Engineer,Kubeflow,medium
+106,Machine Learning Engineer,ONNX,medium
+106,Machine Learning Engineer,C++,low
+106,Machine Learning Engineer,TensorRT,low
+107,Full Stack Engineer,JavaScript,high
+107,Full Stack Engineer,Node.js,high
+107,Full Stack Engineer,AWS,medium
+107,Full Stack Engineer,Express.js,medium
+107,Full Stack Engineer,CI/CD,low
+107,Full Stack Engineer,System Design,low
+108,Data Scientist,Pandas,high
+108,Data Scientist,SQL,high
+108,Data Scientist,PyTorch,high
+108,Data Scientist,Python,high
+108,Data Scientist,TensorFlow,medium
+108,Data Scientist,Spark,medium
+108,Data Scientist,Data Visualization,medium
+108,Data Scientist,Statistics,medium
+108,Data Scientist,NLP,low
+108,Data Scientist,A/B Testing,low
+109,Cloud Architect,Security Architecture,high
+109,Cloud Architect,Cloud Infrastructure,high
+109,Cloud Architect,Microservices,medium
+109,Cloud Architect,Azure,medium
+109,Cloud Architect,Cost Optimization,medium
+109,Cloud Architect,Networking,medium
+109,Cloud Architect,Serverless,low
+109,Cloud Architect,Disaster Recovery,low
+110,QA / Automation Engineer,Playwright,high
+110,QA / Automation Engineer,Python,high
+110,QA / Automation Engineer,Cypress,high
+110,QA / Automation Engineer,TestNG,medium
+110,QA / Automation Engineer,CI/CD Integration,medium
+110,QA / Automation Engineer,SQL,low
+110,QA / Automation Engineer,JMeter,low
+111,Digital Marketing Specialist,Google Analytics,high
+111,Digital Marketing Specialist,Google Ads,high
+111,Digital Marketing Specialist,SEO,high
+111,Digital Marketing Specialist,Social Media Marketing,high
+111,Digital Marketing Specialist,HubSpot,medium
+111,Digital Marketing Specialist,PPC,medium
+111,Digital Marketing Specialist,Meta Ads,medium
+111,Digital Marketing Specialist,Copywriting,medium
+111,Digital Marketing Specialist,Looker Studio,low
+112,Database Administrator (DBA),Oracle DB,high
+112,Database Administrator (DBA),Database Replication,high
+112,Database Administrator (DBA),MySQL,high
+112,Database Administrator (DBA),PostgreSQL,high
+112,Database Administrator (DBA),NoSQL,medium
+112,Database Administrator (DBA),Performance Tuning,medium
+112,Database Administrator (DBA),Linux,medium
+112,Database Administrator (DBA),Bash Scripting,low
+112,Database Administrator (DBA),MongoDB,low
+112,Database Administrator (DBA),High Availability,low
+113,Frontend Engineer,TypeScript,high
+113,Frontend Engineer,CSS3,high
+113,Frontend Engineer,HTML5,high
+113,Frontend Engineer,Responsive Design,medium
+113,Frontend Engineer,Redux,medium
+113,Frontend Engineer,Storybook,low
+114,Full Stack Engineer,React,high
+114,Full Stack Engineer,PostgreSQL,high
+114,Full Stack Engineer,Next.js,medium
+114,Full Stack Engineer,AWS,medium
+114,Full Stack Engineer,Tailwind CSS,medium
+114,Full Stack Engineer,Jest,low
+115,Frontend Engineer,JavaScript,high
+115,Frontend Engineer,React,high
+115,Frontend Engineer,Vue.js,medium
+115,Frontend Engineer,REST APIs,medium
+115,Frontend Engineer,Responsive Design,medium
+115,Frontend Engineer,Redux,medium
+115,Frontend Engineer,Cypress,low
+115,Frontend Engineer,Vite,low
+116,Financial Analyst,Forecasting,high
+116,Financial Analyst,Financial Modeling,high
+116,Financial Analyst,Excel (VBA/Macros),high
+116,Financial Analyst,SQL,high
+116,Financial Analyst,SAP,medium
+116,Financial Analyst,Variance Analysis,medium
+116,Financial Analyst,Corporate Finance,medium
+116,Financial Analyst,Tableau,medium
+116,Financial Analyst,Python,low
+117,Database Administrator (DBA),Oracle DB,high
+117,Database Administrator (DBA),Database Replication,high
+117,Database Administrator (DBA),SQL Optimization,high
+117,Database Administrator (DBA),PostgreSQL,high
+117,Database Administrator (DBA),Database Security,medium
+117,Database Administrator (DBA),Backup & Recovery,medium
+117,Database Administrator (DBA),MongoDB,low
+117,Database Administrator (DBA),Python,low
+118,Frontend Engineer,JavaScript,high
+118,Frontend Engineer,Tailwind CSS,high
+118,Frontend Engineer,CSS3,high
+118,Frontend Engineer,React,high
+118,Frontend Engineer,Vue.js,medium
+118,Frontend Engineer,REST APIs,medium
+118,Frontend Engineer,Jest,medium
+118,Frontend Engineer,WebSockets,low
+118,Frontend Engineer,Storybook,low
+118,Frontend Engineer,Sass/SCSS,low
+119,Cloud Architect,AWS,high
+119,Cloud Architect,Terraform,high
+119,Cloud Architect,Cloud Infrastructure,high
+119,Cloud Architect,Security Architecture,high
+119,Cloud Architect,Kubernetes,medium
+119,Cloud Architect,Azure,medium
+119,Cloud Architect,Microservices,medium
+119,Cloud Architect,Serverless,low
+119,Cloud Architect,Compliance,low
+120,Data Engineer,Snowflake,high
+120,Data Engineer,ETL Pipelines,high
+120,Data Engineer,BigQuery,medium
+120,Data Engineer,Data Warehousing,medium
+120,Data Engineer,dbt,medium
+120,Data Engineer,AWS Redshift,medium
+120,Data Engineer,Kubernetes,low
+120,Data Engineer,Presto,low
+120,Data Engineer,Docker,low
+121,Backend Engineer,REST APIs,high
+121,Backend Engineer,Node.js,high
+121,Backend Engineer,Go,high
+121,Backend Engineer,PostgreSQL,high
+121,Backend Engineer,Kafka,medium
+121,Backend Engineer,Redis,medium
+121,Backend Engineer,Elasticsearch,low
+121,Backend Engineer,Kubernetes,low
+121,Backend Engineer,Linux,low
+122,Data Scientist,PyTorch,high
+122,Data Scientist,Scikit-Learn,high
+122,Data Scientist,Pandas,high
+122,Data Scientist,Statistics,medium
+122,Data Scientist,Data Visualization,medium
+122,Data Scientist,A/B Testing,low
+122,Data Scientist,Git,low
+122,Data Scientist,Feature Engineering,low
+123,Frontend Engineer,CSS3,high
+123,Frontend Engineer,JavaScript,high
+123,Frontend Engineer,Tailwind CSS,high
+123,Frontend Engineer,Jest,medium
+123,Frontend Engineer,REST APIs,medium
+123,Frontend Engineer,Sass/SCSS,low
+124,Machine Learning Engineer,TensorFlow,high
+124,Machine Learning Engineer,MLOps,high
+124,Machine Learning Engineer,MLflow,medium
+124,Machine Learning Engineer,ONNX,medium
+124,Machine Learning Engineer,REST APIs,medium
+124,Machine Learning Engineer,AWS SageMaker,medium
+124,Machine Learning Engineer,CUDA,low
+124,Machine Learning Engineer,Git,low
+124,Machine Learning Engineer,Spark,low
+125,Frontend Engineer,JavaScript,high
+125,Frontend Engineer,Tailwind CSS,high
+125,Frontend Engineer,HTML5,high
+125,Frontend Engineer,React,high
+125,Frontend Engineer,Jest,medium
+125,Frontend Engineer,Responsive Design,medium
+125,Frontend Engineer,Redux,medium
+125,Frontend Engineer,PWA,low
+125,Frontend Engineer,Storybook,low
+125,Frontend Engineer,Cypress,low
+126,UI/UX Designer,Prototyping,high
+126,UI/UX Designer,Usability Testing,high
+126,UI/UX Designer,Information Architecture,medium
+126,UI/UX Designer,Adobe XD,medium
+126,UI/UX Designer,User Personas,medium
+126,UI/UX Designer,Interaction Design,medium
+126,UI/UX Designer,Design Thinking,low
+127,Digital Marketing Specialist,SEO,high
+127,Digital Marketing Specialist,Content Marketing,high
+127,Digital Marketing Specialist,Google Analytics,high
+127,Digital Marketing Specialist,Social Media Marketing,high
+127,Digital Marketing Specialist,HubSpot,medium
+127,Digital Marketing Specialist,Email Marketing,medium
+127,Digital Marketing Specialist,Copywriting,medium
+127,Digital Marketing Specialist,CRM,low
+127,Digital Marketing Specialist,Canva,low
+128,QA / Automation Engineer,Cypress,high
+128,QA / Automation Engineer,Python,high
+128,QA / Automation Engineer,Jira,medium
+128,QA / Automation Engineer,TestNG,medium
+128,QA / Automation Engineer,CI/CD Integration,medium
+128,QA / Automation Engineer,Cucumber/BDD,low
+129,Mobile App Developer (iOS/Android),Kotlin,high
+129,Mobile App Developer (iOS/Android),Flutter,high
+129,Mobile App Developer (iOS/Android),REST APIs,medium
+129,Mobile App Developer (iOS/Android),TypeScript,medium
+129,Mobile App Developer (iOS/Android),Jetpack Compose,medium
+129,Mobile App Developer (iOS/Android),Firebase,low
+129,Mobile App Developer (iOS/Android),GraphQL,low
+129,Mobile App Developer (iOS/Android),CI/CD for Mobile,low
+130,QA / Automation Engineer,Cypress,high
+130,QA / Automation Engineer,Playwright,high
+130,QA / Automation Engineer,Postman,medium
+130,QA / Automation Engineer,Jest,medium
+130,QA / Automation Engineer,CI/CD Integration,medium
+130,QA / Automation Engineer,Git,low
+130,QA / Automation Engineer,JMeter,low
+131,QA / Automation Engineer,Python,high
+131,QA / Automation Engineer,Playwright,high
+131,QA / Automation Engineer,TestNG,medium
+131,QA / Automation Engineer,Jest,medium
+131,QA / Automation Engineer,Postman,medium
+131,QA / Automation Engineer,JMeter,low
+131,QA / Automation Engineer,LoadRunner,low
+132,Full Stack Engineer,JavaScript,high
+132,Full Stack Engineer,REST APIs,high
+132,Full Stack Engineer,Node.js,high
+132,Full Stack Engineer,TypeScript,high
+132,Full Stack Engineer,Tailwind CSS,medium
+132,Full Stack Engineer,AWS,medium
+132,Full Stack Engineer,Git,medium
+132,Full Stack Engineer,MongoDB,medium
+132,Full Stack Engineer,GraphQL,low
+132,Full Stack Engineer,Redis,low
+133,Product Manager,Product Strategy,high
+133,Product Manager,Roadmapping,high
+133,Product Manager,Market Research,medium
+133,Product Manager,SQL,medium
+133,Product Manager,Product Analytics,medium
+133,Product Manager,A/B Testing,medium
+133,Product Manager,Figma,low
+133,Product Manager,Go-To-Market Strategy,low
+134,Data Scientist,Pandas,high
+134,Data Scientist,Scikit-Learn,high
+134,Data Scientist,Statistics,medium
+134,Data Scientist,AWS,medium
+134,Data Scientist,TensorFlow,medium
+134,Data Scientist,Spark,medium
+134,Data Scientist,Docker,low
+135,Product Manager,User Stories,high
+135,Product Manager,Roadmapping,high
+135,Product Manager,A/B Testing,medium
+135,Product Manager,Jira,medium
+135,Product Manager,PRD Writing,low
+136,Machine Learning Engineer,TensorFlow,high
+136,Machine Learning Engineer,Docker,high
+136,Machine Learning Engineer,Kubeflow,medium
+136,Machine Learning Engineer,AWS SageMaker,medium
+136,Machine Learning Engineer,TensorRT,low
+136,Machine Learning Engineer,System Design,low
+136,Machine Learning Engineer,Git,low
+137,Frontend Engineer,Tailwind CSS,high
+137,Frontend Engineer,Next.js,high
+137,Frontend Engineer,CSS3,high
+137,Frontend Engineer,Responsive Design,medium
+137,Frontend Engineer,Jest,medium
+137,Frontend Engineer,REST APIs,medium
+137,Frontend Engineer,Redux,medium
+137,Frontend Engineer,WebSockets,low
+137,Frontend Engineer,Cypress,low
+137,Frontend Engineer,Figma,low
+138,Financial Analyst,Forecasting,high
+138,Financial Analyst,Financial Reporting,high
+138,Financial Analyst,Corporate Finance,medium
+138,Financial Analyst,SAP,medium
+138,Financial Analyst,Power BI,medium
+138,Financial Analyst,Tableau,medium
+138,Financial Analyst,Valuation,low
+138,Financial Analyst,Bloomberg Terminal,low
+138,Financial Analyst,Accounting,low
+139,Financial Analyst,Financial Modeling,high
+139,Financial Analyst,Financial Reporting,high
+139,Financial Analyst,Tableau,medium
+139,Financial Analyst,Corporate Finance,medium
+139,Financial Analyst,SAP,medium
+139,Financial Analyst,Power BI,medium
+139,Financial Analyst,Valuation,low
+139,Financial Analyst,Python,low
+139,Financial Analyst,Bloomberg Terminal,low
+140,Cloud Architect,Security Architecture,high
+140,Cloud Architect,System Design,high
+140,Cloud Architect,Kubernetes,medium
+140,Cloud Architect,Microservices,medium
+140,Cloud Architect,Compliance,low
+140,Cloud Architect,Docker,low
+140,Cloud Architect,Python,low
+141,Database Administrator (DBA),MySQL,high
+141,Database Administrator (DBA),SQL Optimization,high
+141,Database Administrator (DBA),Database Security,medium
+141,Database Administrator (DBA),Performance Tuning,medium
+141,Database Administrator (DBA),NoSQL,medium
+141,Database Administrator (DBA),MongoDB,low
+141,Database Administrator (DBA),AWS RDS,low
+142,Data Scientist,Pandas,high
+142,Data Scientist,Scikit-Learn,high
+142,Data Scientist,PyTorch,high
+142,Data Scientist,Deep Learning,medium
+142,Data Scientist,TensorFlow,medium
+142,Data Scientist,Data Visualization,medium
+142,Data Scientist,Spark,medium
+142,Data Scientist,Feature Engineering,low
+142,Data Scientist,Git,low
+143,Cybersecurity Analyst,Network Security,high
+143,Cybersecurity Analyst,SIEM,high
+143,Cybersecurity Analyst,Wireshark,medium
+143,Cybersecurity Analyst,IAM,medium
+143,Cybersecurity Analyst,Cloud Security,low
+143,Cybersecurity Analyst,Metasploit,low
+143,Cybersecurity Analyst,Linux,low
+144,Product Manager,User Stories,high
+144,Product Manager,Roadmapping,high
+144,Product Manager,Agile/Scrum,high
+144,Product Manager,SQL,medium
+144,Product Manager,Jira,medium
+144,Product Manager,Product Analytics,medium
+144,Product Manager,A/B Testing,medium
+144,Product Manager,Go-To-Market Strategy,low
+144,Product Manager,Data Analysis,low
+144,Product Manager,Wireframing,low
+145,Cloud Architect,Cloud Infrastructure,high
+145,Cloud Architect,System Design,high
+145,Cloud Architect,Terraform,high
+145,Cloud Architect,Kubernetes,medium
+145,Cloud Architect,GCP,medium
+145,Cloud Architect,IaC,low
+145,Cloud Architect,Python,low
+146,Database Administrator (DBA),PostgreSQL,high
+146,Database Administrator (DBA),MySQL,high
+146,Database Administrator (DBA),Oracle DB,high
+146,Database Administrator (DBA),Linux,medium
+146,Database Administrator (DBA),Database Security,medium
+146,Database Administrator (DBA),Performance Tuning,medium
+146,Database Administrator (DBA),AWS RDS,low
+147,Frontend Engineer,Next.js,high
+147,Frontend Engineer,Tailwind CSS,high
+147,Frontend Engineer,JavaScript,high
+147,Frontend Engineer,TypeScript,high
+147,Frontend Engineer,GraphQL,medium
+147,Frontend Engineer,Redux,medium
+147,Frontend Engineer,Vue.js,medium
+147,Frontend Engineer,PWA,low
+147,Frontend Engineer,Storybook,low
+147,Frontend Engineer,Sass/SCSS,low
+148,Financial Analyst,Financial Modeling,high
+148,Financial Analyst,Forecasting,high
+148,Financial Analyst,Corporate Finance,medium
+148,Financial Analyst,Variance Analysis,medium
+148,Financial Analyst,Bloomberg Terminal,low
+148,Financial Analyst,Valuation,low
+148,Financial Analyst,Data Analysis,low
+149,QA / Automation Engineer,Playwright,high
+149,QA / Automation Engineer,Python,high
+149,QA / Automation Engineer,Test Automation,high
+149,QA / Automation Engineer,Java,high
+149,QA / Automation Engineer,Jest,medium
+149,QA / Automation Engineer,Postman,medium
+149,QA / Automation Engineer,Cucumber/BDD,low
+149,QA / Automation Engineer,JMeter,low
+149,QA / Automation Engineer,Appium,low
+150,Mobile App Developer (iOS/Android),Flutter,high
+150,Mobile App Developer (iOS/Android),Kotlin,high
+150,Mobile App Developer (iOS/Android),iOS Development,high
+150,Mobile App Developer (iOS/Android),TypeScript,medium
+150,Mobile App Developer (iOS/Android),REST APIs,medium
+150,Mobile App Developer (iOS/Android),GraphQL,low
+150,Mobile App Developer (iOS/Android),CI/CD for Mobile,low
+151,Cloud Architect,AWS,high
+151,Cloud Architect,System Design,high
+151,Cloud Architect,Azure,medium
+151,Cloud Architect,Microservices,medium
+151,Cloud Architect,GCP,medium
+151,Cloud Architect,Python,low
+152,Digital Marketing Specialist,SEO,high
+152,Digital Marketing Specialist,Content Marketing,high
+152,Digital Marketing Specialist,Social Media Marketing,high
+152,Digital Marketing Specialist,Google Ads,high
+152,Digital Marketing Specialist,Copywriting,medium
+152,Digital Marketing Specialist,Email Marketing,medium
+152,Digital Marketing Specialist,Meta Ads,medium
+152,Digital Marketing Specialist,Canva,low
+152,Digital Marketing Specialist,Looker Studio,low
+153,Product Manager,Stakeholder Management,high
+153,Product Manager,Roadmapping,high
+153,Product Manager,Product Strategy,high
+153,Product Manager,Product Analytics,medium
+153,Product Manager,Jira,medium
+153,Product Manager,Figma,low
+153,Product Manager,PRD Writing,low
